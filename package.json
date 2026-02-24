@@ -1,0 +1,24 @@
+{
+  "name": "ezra-ai-tutor",
+  "version": "4.1.0",
+  "description": "AI civics tutor for Israeli Bagrut exam preparation",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test:zkh": "echo 'ZKH eval suite — coming in Sprint 1 Task 4'"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0"
+  }
+}
